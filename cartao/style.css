@@ -1,0 +1,58 @@
+*{
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+
+.container{
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffee8c;
+}
+
+.content-container{
+  /* espessura tipo de borda e cor */
+  border: 2px solid rgb(79, 77, 77);
+  width: 500px;
+  border-radius: 10px;
+  /* display flex, permite que a caixa se torne flexível, assim tendo mais controle do código */
+  display: flex;
+  /* define o posicionamento */
+  flex-direction: column;
+  /* alinhamento horizontal */
+  justify-content: center;
+  /* alinhamento vertical */
+  align-items: center;
+  /* preenchimento interno */
+  padding: 20px;
+  /* prenchimento entre os itens interno e externo */
+  gap: 20px;
+}
+.text-container{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  font-size: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+img{
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  border: 2px solid rgb(79, 77, 77);
+  object-fit: cover;
+}
+
+a{
+  /* remove decorações específicas */
+  text-decoration: none;
+  color: rgb(79, 77, 77);
+  /* define a espessura da fonte */
+  font-weight: bold;
+}

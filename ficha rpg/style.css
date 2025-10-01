@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ficha de Personagem</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="ficha-container">
+
+        <header class="ficha-header">
+            <img src="https://primepop.com.br/wp-content/uploads/2024/09/portada_sousou-no-frieren-37-1024x576.jpg" alt="Frieren" class="personagem-foto">
+            <h1 class="personagem-nome">Frieren</h1>
+            <h2 class="personagem-titulo">Maga da Jornada</h2>
+        </header>
+
+        <section class="ficha-bio">
+            <p>Frieren é uma maga elfa centenária que fez parte do grupo de heróis que derrotou o Rei Demônio. Após a morte de seu antigo companheiro, Himmel, ela embarca em uma nova jornada para entender melhor os sentimentos humanos e as memórias que eles compartilham.</p>
+        </section>
+
+        <section class="ficha-habilidades">
+            <h3>Magias e Habilidades Principais</h3>
+            <ul>
+                <li>Zoltraak (Magia de Ataque Básico)</li>
+                <li>Magia Anti-Mágica</li>
+                <li>Levitação e Magia de Voo</li>
+                <li>Vasta Conhecimento Mágico e História</li>
+                <li>Imortalidade (longevidade élfica)</li>
+                <li>Coleta de Magias "Inúteis"</li>
+            </ul>
+        </section>
+
+    </div>
+
+</body>
+</html>
+
+/* Estilo para o corpo da página */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e905d6;
+    background-image: url(https://images.wallpapersden.com/image/download/frieren-hd-frieren-beyond-journey-s-end_bmdoamyUmZqaraWkpJRpamVlrWdsa2Y.jpg);
+    background-size: cover;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Estilo para o contêiner principal da ficha */
+.ficha-container {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    padding: 30px;
+    text-align: center;
+}
+
+/* Estilo para a imagem do personagem */
+.personagem-foto {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; 
+    border: 3px solid #ff9900;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+/* Estilos para os títulos */
+.personagem-nome {
+    color: #ff9900;
+    font-size: 2.5em;
+    margin: 10px 0 5px;
+}
+
+.personagem-titulo {
+    color: #555;
+    font-size: 1.2em;
+    font-style: italic;
+    margin: 0;
+}
+
+/* Estilo para a biografia */
+.ficha-bio p {
+    line-height: 1.6;
+    color: #444;
+}
+
+/* Estilo para a lista de habilidades */
+.ficha-habilidades h3 {
+    margin-top: 20px;
+    color: #333;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 5px;
+}
+
+.ficha-habilidades ul {
+    list-style: none;
+    padding: 0;
+}
+
+.ficha-habilidades li {
+    background-color: #f9f9f9;
+    border: 1px solid #eee;
+    margin-bottom: 8px;
+    padding: 10px;
+    border-radius: 5px;
+}
